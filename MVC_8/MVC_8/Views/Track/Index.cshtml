@@ -1,0 +1,37 @@
+﻿@model IEnumerable<Track>
+
+@{
+    ViewData["Title"] = "Tracks List";
+}
+
+<div class="container mt-4">
+    <h2>Tracks Management</h2>
+    <hr />
+    
+    <a asp-action="Create" asp-controller="Track" class="btn btn-success mb-3">Create New Track</a>
+
+    <table class="table table-bordered table-striped table-hover">
+        <thead class="table-dark">
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Description</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.ID</td>
+                    <td>@item.Name</td>
+                    <td>@item.Description</td>
+                    <td>
+                        <a asp-action="Edit" asp-route-id="@item.ID" class="btn btn-primary btn-sm">Edit</a>
+                        <a asp-action="Delete" asp-route-id="@item.ID" class="btn btn-danger btn-sm" onclick="return confirm('Are you sure you want to delete this track?');">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

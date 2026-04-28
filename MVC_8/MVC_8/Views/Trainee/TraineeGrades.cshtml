@@ -1,0 +1,50 @@
+﻿@model IEnumerable<Trainee>
+
+@{
+    ViewData["Title"] = "Trainees Grades Report";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4">Trainees Grades Report</h2>
+    
+    <table class="table table-hover table-bordered shadow-sm">
+        <thead class="table-dark">
+            <tr>
+                <th style="width: 20%;">Trainee Name</th>
+                <th style="width: 15%;">Track</th>
+                <th>Courses & Grades</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var trainee in Model)
+            {
+                <tr>
+                    <td class="fw-bold">@trainee.Name</td>
+                    <td>@(trainee.Trk?.Name ?? "No Track")</td>
+                    <td>
+                        @if (trainee.TraineeCourses != null && trainee.TraineeCourses.Any())
+                        {
+                            <ul class="list-group list-group-flush">
+                                @foreach (var gradeItem in trainee.TraineeCourses)
+                                {
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        @(gradeItem.Course?.Topic ?? "Unknown Course")
+                                        <span class="badge bg-primary rounded-pill">@gradeItem.Grade / 100</span>
+                                    </li>
+                                }
+                            </ul>
+                        }
+                        else
+                        {
+                            <span class="text-muted italic">No courses assigned yet.</span>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    
+    <div class="mt-3">
+        <a asp-action="Index" class="btn btn-secondary">Back to Trainees List</a>
+    </div>
+</div>

@@ -1,0 +1,45 @@
+﻿@model IEnumerable<Trainee>
+
+@{
+    ViewData["Title"] = "Trainees List";
+}
+
+<div class="container mt-4">
+    <h2>Trainees Management</h2>
+    <hr />
+
+    <a asp-action="Create" class="btn btn-success mb-3">Add New Trainee</a>
+
+    <table class="table table-bordered table-striped">
+        <thead class="table-dark">
+            <tr>
+                <th>Name</th>
+                <th>Gender</th>
+                <th>Email</th>
+                <th>Mobile</th>
+                <th>Birthdate</th>
+                <th>Track Name</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Name</td>
+                    <td>@item.Gender</td>
+                    <td>@item.Email</td>
+                    <td>@item.MobileNo</td>
+                    <td>@item.Birthdate.ToShortDateString()</td>
+                    <td>@(item.Trk != null ? item.Trk.Name : "No Track")</td>
+                    <td>
+                        <a asp-action="Edit" asp-route-id="@item.ID" class="btn btn-primary btn-sm">Edit</a>
+                        <a asp-action="Delete" asp-route-id="@item.ID" class="btn btn-danger btn-sm" onclick="return confirm('Delete this trainee?');">Delete</a>
+                        <a asp-action="AddCourseGrade" asp-route-id="@item.ID" class="btn btn-warning btn-sm">Update Grade</a>
+                        <a asp-action="TraineeGrades"  class="btn btn-warning btn-sm">Trainee Grades</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,11 @@
+﻿@model Product
+
+<div class="card h-100 shadow-sm" style="width: 18rem; margin: 10px;">
+    <img src="@(Model.Image)" class="card-img-top" alt="@Model.Name" style="height: 200px; object-fit: cover;">
+    
+    <div class="card-body">
+        <h5 class="card-title text-primary fw-bold">@Model.Name</h5>
+        <h6 class="card-subtitle mb-2 text-success">Price: $@Model.Price</h6>
+        <p class="card-text text-muted" style="font-size: 0.9em;">@Model.Description</p>
+    </div>
+</div>

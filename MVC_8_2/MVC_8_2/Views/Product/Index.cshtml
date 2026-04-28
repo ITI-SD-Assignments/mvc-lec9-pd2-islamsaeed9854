@@ -1,0 +1,25 @@
+﻿@model IEnumerable<Product>
+
+@{
+    ViewData["Title"] = "Products List";
+}
+
+<div class="container mt-4">
+    <h2>All Products</h2>
+    <a asp-action="Create" class="btn btn-success mb-4">Add New Product</a>
+
+    <div class="row">
+        @foreach (var item in Model)
+        {
+            <div class="col-md-4 mb-4 d-flex flex-column align-items-center">
+                <partial name="_CardPartial" model="item" />
+                
+                <div class="mt-2 text-center" style="width: 18rem;">
+                    <a asp-action="Edit" asp-route-id="@item.ID" class="btn btn-primary btn-sm">Edit</a>
+                    <a asp-action="Details" asp-route-id="@item.ID" class="btn btn-info btn-sm text-white">Details</a>
+                    <a asp-action="Delete" asp-route-id="@item.ID" class="btn btn-danger btn-sm">Delete</a>
+                </div>
+            </div>
+        }
+    </div>
+</div>

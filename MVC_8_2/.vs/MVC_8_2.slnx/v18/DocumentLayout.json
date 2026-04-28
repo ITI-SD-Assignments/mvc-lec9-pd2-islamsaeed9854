@@ -1,0 +1,112 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C_sharp_Training\\MVC_8_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DFF983D5-0E20-F060-EFF5-6CAA3CEA80E6}|MVC_8_2\\MVC_8_2.csproj|d:\\c_sharp_training\\mvc_8_2\\mvc_8_2\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DFF983D5-0E20-F060-EFF5-6CAA3CEA80E6}|MVC_8_2\\MVC_8_2.csproj|solutionrelative:mvc_8_2\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFF983D5-0E20-F060-EFF5-6CAA3CEA80E6}|MVC_8_2\\MVC_8_2.csproj|d:\\c_sharp_training\\mvc_8_2\\mvc_8_2\\views\\shared\\_cardpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DFF983D5-0E20-F060-EFF5-6CAA3CEA80E6}|MVC_8_2\\MVC_8_2.csproj|solutionrelative:mvc_8_2\\views\\shared\\_cardpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFF983D5-0E20-F060-EFF5-6CAA3CEA80E6}|MVC_8_2\\MVC_8_2.csproj|d:\\c_sharp_training\\mvc_8_2\\mvc_8_2\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DFF983D5-0E20-F060-EFF5-6CAA3CEA80E6}|MVC_8_2\\MVC_8_2.csproj|solutionrelative:mvc_8_2\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFF983D5-0E20-F060-EFF5-6CAA3CEA80E6}|MVC_8_2\\MVC_8_2.csproj|d:\\c_sharp_training\\mvc_8_2\\mvc_8_2\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFF983D5-0E20-F060-EFF5-6CAA3CEA80E6}|MVC_8_2\\MVC_8_2.csproj|solutionrelative:mvc_8_2\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFF983D5-0E20-F060-EFF5-6CAA3CEA80E6}|MVC_8_2\\MVC_8_2.csproj|d:\\c_sharp_training\\mvc_8_2\\mvc_8_2\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DFF983D5-0E20-F060-EFF5-6CAA3CEA80E6}|MVC_8_2\\MVC_8_2.csproj|solutionrelative:mvc_8_2\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\C_sharp_Training\\MVC_8_2\\MVC_8_2\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MVC_8_2\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "D:\\C_sharp_Training\\MVC_8_2\\MVC_8_2\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "MVC_8_2\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T14:23:22.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\C_sharp_Training\\MVC_8_2\\MVC_8_2\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "MVC_8_2\\Views\\Product\\Create.cshtml",
+              "ToolTip": "D:\\C_sharp_Training\\MVC_8_2\\MVC_8_2\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "MVC_8_2\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAC4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T14:17:45.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\C_sharp_Training\\MVC_8_2\\MVC_8_2\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "MVC_8_2\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\C_sharp_Training\\MVC_8_2\\MVC_8_2\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "MVC_8_2\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:15:50.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_CardPartial.cshtml",
+              "DocumentMoniker": "D:\\C_sharp_Training\\MVC_8_2\\MVC_8_2\\Views\\Shared\\_CardPartial.cshtml",
+              "RelativeDocumentMoniker": "MVC_8_2\\Views\\Shared\\_CardPartial.cshtml",
+              "ToolTip": "D:\\C_sharp_Training\\MVC_8_2\\MVC_8_2\\Views\\Shared\\_CardPartial.cshtml",
+              "RelativeToolTip": "MVC_8_2\\Views\\Shared\\_CardPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T14:09:17.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\C_sharp_Training\\MVC_8_2\\MVC_8_2\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC_8_2\\Views\\Product\\Index.cshtml",
+              "ToolTip": "D:\\C_sharp_Training\\MVC_8_2\\MVC_8_2\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "MVC_8_2\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T14:06:32.391Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+﻿@using MVC_8_2.ViewModels
+@model Product_Cust_ViewModel
+
+@{
+    ViewData["Title"] = "Customer Details";
+}
+
+<div class="container mt-4">
+    <h2>Customer Information</h2>
+    <hr />
+    <div class="alert alert-info">
+        <strong>ID:</strong> @Model.CustomerID <br />
+        <strong>Name:</strong> @Model.CustomerName
+    </div>
+
+    <h3 class="mt-5 mb-3">Customer Products</h3>
+    
+    <div class="row">
+        @if (Model.Products != null && Model.Products.Any())
+        {
+            foreach (var item in Model.Products)
+            {
+                <div class="col-md-4 mb-4 d-flex align-items-stretch">
+                    <partial name="_CardPartial" model="item" />
+                </div>
+            }
+        }
+        else
+        {
+            <div class="alert alert-warning">This customer has no products yet.</div>
+        }
+    </div>
+
+    <div class="mt-4">
+        <a asp-action="Index" class="btn btn-secondary">Back to Customers List</a>
+    </div>
+</div>

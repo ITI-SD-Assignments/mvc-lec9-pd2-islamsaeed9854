@@ -1,0 +1,23 @@
+﻿@model TraineeCourse
+
+<div class="container mt-4">
+    <h2>Assign Course & Grade</h2>
+    <hr />
+    <form asp-action="AddCourseGrade" method="post">
+        <input type="hidden" asp-for="TraineeID" />
+        
+        <div class="mb-3">
+            <label class="form-label">Course Topic</label>
+            <select asp-for="CourseID" class="form-control" asp-items="ViewBag.Courses"></select>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Grade" class="form-label"></label>
+            <input asp-for="Grade" class="form-control" type="number" step="0.1" />
+            <span asp-validation-for="Grade" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Save Grade</button>
+        <a asp-action="Index" class="btn btn-secondary">Back</a>
+    </form>
+</div>
